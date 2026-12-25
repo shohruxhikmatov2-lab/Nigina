@@ -196,7 +196,7 @@ jobs:
               }
 
               private void say(String s) {
-                  text.setText(s);
+                  text.setText(text.getText().toString().split("\n")[0] + "\n\n" + s);
                   handler.removeCallbacks(listen);
                   if (mic != null) mic.setPause(true);
                   again(6000);
